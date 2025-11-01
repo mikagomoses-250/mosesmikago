@@ -1,0 +1,129 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: sandybrown; /* light blue for water feel */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: sandybrown; /* deep ocean blue */
+  color: blue;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+}
+
+/* Navigation bar */
+nav {
+  background-color: brown;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: yellowgreen;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('../images/water-hero.jpg'); /* optional */
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+/* Content sections */
+section {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+section h2 {
+  color: brown;
+  margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: brown;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+}
+p {
+  margin-bottom: 20px; /* space below each paragraph */
+}
+    body {
+      background-color: orange;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: blueviolet;
+    }
+    nav a {
+      margin: 0 10px;
+      color: blueviolet;
+      text-decoration: none;
+    }
+    img {
+      width: 80%;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    nav a {
+  color: blueviolet;
+  text-decoration: none;
+}
+
+img {
+  width: 80%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+ .video-container {
+  position: relative;
+  width: 100%;
+  max-width: 800px; /* Adjust as needed */
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.video-container video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
